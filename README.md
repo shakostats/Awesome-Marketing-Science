@@ -68,6 +68,7 @@ A collection of open source repositories and libraries.
 *   [MMM Prior Elicitation](https://github.com/louismagowan/mmm-prior-elicitation) ![Github Stars](https://img.shields.io/github/stars/louismagowan/mmm-prior-elicitation.svg?style=social) - Practical tools for prior elicitation and Bayesian MMM calibration.
 *   [mmm-stan](https://github.com/sibylhe/mmm_stan) ![Github Stars](https://img.shields.io/github/stars/sibylhe/mmm_stan.svg?style=social)
 *   [pymc-marketing](https://github.com/pymc-labs/pymc-marketing) ![Github Stars](https://img.shields.io/github/stars/pymc-labs/pymc-marketing.svg?style=social)
+*   [rapid-mmm](https://github.com/dataloton/rapid-mmm) ![Github Stars](https://img.shields.io/github/stars/dataloton/rapid-mmm.svg?style=social) - Compares MMM engines (Meridian, PyMC-Marketing, Robyn and its own Bayesian engine), grades the evidence behind each channel and designs geo tests to settle it; runs as a local MCP server.
 *   [Robyn](https://github.com/facebookexperimental/Robyn) ![Github Stars](https://img.shields.io/github/stars/facebookexperimental/Robyn.svg?style=social)
 *   [Robyn \ (R Library)](https://facebookexperimental.github.io/Robyn/)
 
